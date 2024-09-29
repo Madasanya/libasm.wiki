@@ -5,6 +5,9 @@ https://www.quora.com/What-is-the-difference-between-NASM-and-GCC-assembly-progr
 ## NASM Tutorial
 https://cs.lmu.edu/~ray/notes/nasmtutorial/  
 
+## 64 bit x86 calling connvention
+https://aaronbloomfield.github.io/pdr/book/x86-64bit-ccc-chapter.pdf  
+
 ## .s files
 https://stackoverflow.com/questions/10285410/what-are-s-files  
 
