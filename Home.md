@@ -4,3 +4,9 @@ https://www.quora.com/What-is-the-difference-between-NASM-and-GCC-assembly-progr
 
 ## NASM Tutorial
 https://cs.lmu.edu/~ray/notes/nasmtutorial/  
+
+## .s files
+https://stackoverflow.com/questions/10285410/what-are-s-files  
+
+## Intel vs. AT&T syntax
+https://imada.sdu.dk/u/kslarsen/dm546/Material/IntelnATT.htm#:~:text=The%20direction%20of%20the%20operands,second%20operand%20is%20the%20destination.
