@@ -5,7 +5,7 @@ https://www.quora.com/What-is-the-difference-between-NASM-and-GCC-assembly-progr
 ## NASM Tutorial
 https://cs.lmu.edu/~ray/notes/nasmtutorial/  
 
-## 64 bit x86 calling connvention
+## 64 bit x86 calling convention
 https://aaronbloomfield.github.io/pdr/book/x86-64bit-ccc-chapter.pdf  
 
 ## .s files
@@ -16,5 +16,9 @@ https://imada.sdu.dk/u/kslarsen/dm546/Material/IntelnATT.htm#:~:text=The%20direc
 
 ## Position independent executable (PIE)
 https://stackoverflow.com/questions/47778099/what-is-no-pie-used-for  
+
+# Troubleshooting
+## stack linking error
+https://stackoverflow.com/questions/73435637/how-can-i-fix-usr-bin-ld-warning-trap-o-missing-note-gnu-stack-section-imp  
 
 
