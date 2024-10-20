@@ -2,11 +2,22 @@
 ## GCC vs. NASM
 https://www.quora.com/What-is-the-difference-between-NASM-and-GCC-assembly-programming  
 
-## NASM Tutorial
+## NASM Tutorials
 https://cs.lmu.edu/~ray/notes/nasmtutorial/  
+https://www.nasm.us/doc/nasmdoc3.html#section-3.4.2 
+https://www.cs.uaf.edu/2017/fall/cs301/reference/x86_64.html   
+https://medium.com/@nadavlevy1000/functions-in-assembly-the-stack-34f5c1917a81  
+https://userpages.cs.umbc.edu/chang/cs313.f04/nasmdoc/html/nasmdoci.html
+https://stackoverflow.com/questions/2030366/what-do-the-brackets-mean-in-nasm-syntax-for-x86-asm  
 
-## 64 bit x86 calling convention
+  
+
+## 64 bit x86 architecture and calling convention  
+http://6.s081.scripts.mit.edu/sp18/x86-64-architecture-guide.html  
 https://aaronbloomfield.github.io/pdr/book/x86-64bit-ccc-chapter.pdf  
+https://www.cs.uaf.edu/2017/fall/cs301/reference/x86_64.html  
+https://www.felixcloutier.com/x86/  
+https://stackoverflow.com/questions/9268586/what-are-callee-and-caller-saved-registers
 
 ## .s files
 https://stackoverflow.com/questions/10285410/what-are-s-files  
@@ -16,6 +27,13 @@ https://imada.sdu.dk/u/kslarsen/dm546/Material/IntelnATT.htm#:~:text=The%20direc
 
 ## Position independent executable (PIE)
 https://stackoverflow.com/questions/47778099/what-is-no-pie-used-for  
+
+# Debugging
+https://stackoverflow.com/questions/63188810/debugging-nasm-in-vs-code
+https://stackoverflow.com/questions/72694342/gdb-does-not-load-source-lines-from-nasm  
+https://stackoverflow.com/questions/5429137/how-to-print-register-values-in-gdb  
+https://sourceware.org/gdb/current/onlinedocs/gdb.html/Registers.html  
+
 
 # Troubleshooting
 ## stack linking error
