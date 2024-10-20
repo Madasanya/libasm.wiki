@@ -33,6 +33,16 @@ https://stackoverflow.com/questions/63188810/debugging-nasm-in-vs-code
 https://stackoverflow.com/questions/72694342/gdb-does-not-load-source-lines-from-nasm  
 https://stackoverflow.com/questions/5429137/how-to-print-register-values-in-gdb  
 https://sourceware.org/gdb/current/onlinedocs/gdb.html/Registers.html  
+```
+gdbtui ./<executable name>
+b <label>
+layout regs
+layout asm
+```
+```
+print <register_name>
+```
+ 
 
 
 # Troubleshooting
