@@ -37,6 +37,16 @@ https://sourceware.org/gdb/current/onlinedocs/gdb.html/Registers.html
 
 # Troubleshooting
 ## stack linking error
-https://stackoverflow.com/questions/73435637/how-can-i-fix-usr-bin-ld-warning-trap-o-missing-note-gnu-stack-section-imp  
+https://stackoverflow.com/questions/73435637/how-can-i-fix-usr-bin-ld-warning-trap-o-missing-note-gnu-stack-section-imp 
+
+# To be sorted
+https://stackoverflow.com/questions/54342324/how-can-i-compare-the-first-character-of-a-string-with-another-character-in-x86
+
+## cmpsb  
+https://faydoc.tripod.com/cpu/cmpsb.htm
+http://vitaly_filatov.tripod.com/ng/asm/asm_000.17.html
+
+## lea
+https://stackoverflow.com/questions/1658294/whats-the-purpose-of-the-lea-instruction
 
 
