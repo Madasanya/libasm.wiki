@@ -70,7 +70,10 @@ http://vitaly_filatov.tripod.com/ng/asm/asm_000.17.html
 ## lea
 https://stackoverflow.com/questions/1658294/whats-the-purpose-of-the-lea-instruction
 
-# NEG
+## NEG
 https://stackoverflow.com/questions/40516205/converting-a-negative-number-to-a-positive-number-in-assembly-x86  
+https://www.ibm.com/docs/da/aix/7.2?topic=set-neg-negate-instruction  
 
+## malloc in nasm
+https://stackoverflow.com/questions/59697603/how-to-use-malloc-in-asm  
 
