@@ -10,8 +10,6 @@ https://medium.com/@nadavlevy1000/functions-in-assembly-the-stack-34f5c1917a81
 https://userpages.cs.umbc.edu/chang/cs313.f04/nasmdoc/html/nasmdoci.html
 https://stackoverflow.com/questions/2030366/what-do-the-brackets-mean-in-nasm-syntax-for-x86-asm  
 
-  
-
 ## 64 bit x86 architecture and calling convention  
 http://6.s081.scripts.mit.edu/sp18/x86-64-architecture-guide.html  
 https://aaronbloomfield.github.io/pdr/book/x86-64bit-ccc-chapter.pdf  
@@ -27,6 +25,19 @@ https://imada.sdu.dk/u/kslarsen/dm546/Material/IntelnATT.htm#:~:text=The%20direc
 
 ## Position independent executable (PIE)
 https://stackoverflow.com/questions/47778099/what-is-no-pie-used-for  
+
+# Advanced
+## Macros
+https://nasm.us/doc/nasmdoc4.html#section-4.5  
+https://stackoverflow.com/questions/55072277/nasm-macro-local-label-as-parameter-to-another-macro  
+
+## Effective addresses
+https://www.tortall.net/projects/yasm/manual/html/nasm-effaddr.html  
+
+## Syscalls
+https://en.wikibooks.org/wiki/X86_Assembly/Interfacing_with_Linux#Via_dedicated_system_call_invocation_instruction  
+
+
 
 # Debugging
 https://stackoverflow.com/questions/63188810/debugging-nasm-in-vs-code
@@ -58,5 +69,8 @@ http://vitaly_filatov.tripod.com/ng/asm/asm_000.17.html
 
 ## lea
 https://stackoverflow.com/questions/1658294/whats-the-purpose-of-the-lea-instruction
+
+# NEG
+https://stackoverflow.com/questions/40516205/converting-a-negative-number-to-a-positive-number-in-assembly-x86  
 
 
