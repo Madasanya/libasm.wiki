@@ -44,6 +44,7 @@ https://stackoverflow.com/questions/63188810/debugging-nasm-in-vs-code
 https://stackoverflow.com/questions/72694342/gdb-does-not-load-source-lines-from-nasm  
 https://stackoverflow.com/questions/5429137/how-to-print-register-values-in-gdb  
 https://sourceware.org/gdb/current/onlinedocs/gdb.html/Registers.html  
+https://unix.stackexchange.com/questions/297982/how-to-step-into-step-over-and-step-out-with-gdb  
 ```
 gdbtui ./<executable name>
 b <label>
