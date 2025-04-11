@@ -9,6 +9,7 @@ https://www.cs.uaf.edu/2017/fall/cs301/reference/x86_64.html
 https://medium.com/@nadavlevy1000/functions-in-assembly-the-stack-34f5c1917a81  
 https://userpages.cs.umbc.edu/chang/cs313.f04/nasmdoc/html/nasmdoci.html
 https://stackoverflow.com/questions/2030366/what-do-the-brackets-mean-in-nasm-syntax-for-x86-asm  
+https://www.ic.unicamp.br/~pannain/mc404/aulas/pdfs/Art%20Of%20Intel%20x86%20Assembly.pdf
 
 ## 64 bit x86 architecture and calling convention  
 http://6.s081.scripts.mit.edu/sp18/x86-64-architecture-guide.html  
@@ -26,6 +27,12 @@ https://imada.sdu.dk/u/kslarsen/dm546/Material/IntelnATT.htm#:~:text=The%20direc
 ## Position independent executable (PIE)
 https://stackoverflow.com/questions/47778099/what-is-no-pie-used-for  
 
+## Struct size
+https://stackoverflow.com/questions/1841863/size-of-struct-in-c
+
+## Example (number comparison)
+https://forum.nasm.us/index.php?topic=1754.0
+
 # Advanced
 ## Macros
 https://nasm.us/doc/nasmdoc4.html#section-4.5  
@@ -35,9 +42,16 @@ https://stackoverflow.com/questions/55072277/nasm-macro-local-label-as-parameter
 https://www.tortall.net/projects/yasm/manual/html/nasm-effaddr.html  
 
 ## Syscalls
-https://en.wikibooks.org/wiki/X86_Assembly/Interfacing_with_Linux#Via_dedicated_system_call_invocation_instruction  
+https://en.wikibooks.org/wiki/X86_Assembly/Interfacing_with_Linux#Via_dedicated_system_call_invocation_instruction   
+https://filippo.io/linux-syscall-table/ 
 
+## Errno
+https://stackoverflow.com/questions/62046052/how-to-change-errno-value-in-asm-x64  
+https://stackoverflow.com/questions/65628787/handling-errno-in-asm-x86-64
 
+## Linked Lists
+https://codereview.stackexchange.com/questions/45999/linux-nasm-assembly-linked-list-implementation  
+https://codehost.wordpress.com/2011/07/29/59/
 
 # Debugging
 https://stackoverflow.com/questions/63188810/debugging-nasm-in-vs-code
