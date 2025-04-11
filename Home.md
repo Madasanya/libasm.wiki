@@ -78,3 +78,8 @@ https://www.ibm.com/docs/da/aix/7.2?topic=set-neg-negate-instruction
 ## malloc in nasm
 https://stackoverflow.com/questions/59697603/how-to-use-malloc-in-asm  
 
+# Excursus
+
+## make
+https://www.gnu.org/software/make/manual/html_node/Canned-Recipes.html  
+https://www.gnu.org/software/make/manual/html_node/Concept-Index.html#Concept-Index_cp_symbol-10
