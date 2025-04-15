@@ -47,7 +47,8 @@ https://filippo.io/linux-syscall-table/
 
 ## Errno
 https://stackoverflow.com/questions/62046052/how-to-change-errno-value-in-asm-x64  
-https://stackoverflow.com/questions/65628787/handling-errno-in-asm-x86-64
+https://stackoverflow.com/questions/65628787/handling-errno-in-asm-x86-64  
+https://stackoverflow.com/questions/65492192/perror-prints-unknown-error-number-instead-of-message-when-setting-errno
 
 ## Linked Lists
 https://codereview.stackexchange.com/questions/45999/linux-nasm-assembly-linked-list-implementation  
