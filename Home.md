@@ -26,6 +26,7 @@ https://imada.sdu.dk/u/kslarsen/dm546/Material/IntelnATT.htm#:~:text=The%20direc
 
 ## Position independent executable (PIE)
 https://stackoverflow.com/questions/47778099/what-is-no-pie-used-for  
+https://adonis0147.github.io/post/hello_x86_64_assembly/  
 
 ## Struct size
 https://stackoverflow.com/questions/1841863/size-of-struct-in-c
