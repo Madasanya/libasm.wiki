@@ -25,6 +25,7 @@ https://stackoverflow.com/questions/10285410/what-are-s-files
 https://imada.sdu.dk/u/kslarsen/dm546/Material/IntelnATT.htm#:~:text=The%20direction%20of%20the%20operands,second%20operand%20is%20the%20destination.
 
 ## Position independent executable (PIE)
+https://en.wikipedia.org/wiki/Position-independent_code  
 https://stackoverflow.com/questions/47778099/what-is-no-pie-used-for  
 https://adonis0147.github.io/post/hello_x86_64_assembly/  
 
