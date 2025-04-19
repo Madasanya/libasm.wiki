@@ -46,6 +46,8 @@ https://www.tortall.net/projects/yasm/manual/html/nasm-effaddr.html
 ## Syscalls
 https://en.wikibooks.org/wiki/X86_Assembly/Interfacing_with_Linux#Via_dedicated_system_call_invocation_instruction   
 https://filippo.io/linux-syscall-table/ 
+https://stackoverflow.com/questions/71413587/why-is-malloc-considered-a-library-call-and-not-a-system-call  
+https://www.quora.com/Is-malloc-a-system-call
 
 ## Errno
 https://stackoverflow.com/questions/62046052/how-to-change-errno-value-in-asm-x64  
