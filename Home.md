@@ -105,12 +105,3 @@ https://stackoverflow.com/questions/59697603/how-to-use-malloc-in-asm
 ## make
 https://www.gnu.org/software/make/manual/html_node/Canned-Recipes.html  
 https://www.gnu.org/software/make/manual/html_node/Concept-Index.html#Concept-Index_cp_symbol-10
-
-
-## Table Styling in Markdown
-
-<table>
-<tr>
-  <td>$${\color{green} \verb|**|text}$$</td>
-</tr>
-</table>
