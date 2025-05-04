@@ -18,6 +18,9 @@ https://www.cs.uaf.edu/2017/fall/cs301/reference/x86_64.html
 https://www.felixcloutier.com/x86/  
 https://stackoverflow.com/questions/9268586/what-are-callee-and-caller-saved-registers
 
+![image](https://github.com/user-attachments/assets/e3c4f0a3-aec3-4753-a06d-57ee592a5bc4)
+
+
 ## .s files
 https://stackoverflow.com/questions/10285410/what-are-s-files  
 
